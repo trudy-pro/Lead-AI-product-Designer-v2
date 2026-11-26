@@ -1189,9 +1189,10 @@
 }
 .portfolio-home .fig-hero-chip {
   width: calc(126.868 * var(--u));
-  height: calc(113.205 * var(--u));
+  min-height: calc(113.205 * var(--u));
   font-size: calc(11.711 * var(--u));
   line-height: 1.4;
+  text-transform: uppercase;
 }
 .portfolio-home .fig-hero-intro-design {
   top: calc(379 * var(--u));
@@ -1504,4 +1505,20 @@ html:has(.portfolio-home) {
 /* The custom pointer belongs to the landing page, including while a study is open. */
 body:has(.project-overlay) .portfolio-home .portfolio-cursor {
   opacity: 0;
+}
+.portfolio-home .visualization-embed {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  margin-top: 48px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--muted);
+}
+.portfolio-home .visualization-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }

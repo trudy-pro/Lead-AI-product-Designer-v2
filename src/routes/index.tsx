@@ -84,7 +84,7 @@ function Index() {
         <main id="top">
           <section className="fig-hero" aria-labelledby="hero-title">
             <h1 id="hero-title" className="fig-hero-title">
-              I design interfaces. I engineer the systems behind them.
+              Trudy Namutebi — Designer and Frontend Engineer
             </h1>
             <header className="fig-hero-header">
               <a href="#top" className="fig-hero-name">
@@ -192,7 +192,7 @@ function Index() {
             <div className="fig-hero-portrait">
               <img
                 src="/portfolio/trudy-portrait-mfI0FsmO.png"
-                alt="Portrait of Gertrude Namutebi"
+                alt="Trudy Namutebi smiling, standing with hands clasped, wearing a light blue work shirt"
                 width="1240"
                 height="1748"
                 fetchPriority="high"
@@ -200,25 +200,19 @@ function Index() {
             </div>
             <p className="fig-hero-word fig-hero-designer">DESIGNER</p>
             <p className="fig-hero-card fig-hero-intro fig-hero-intro-design">
-              Product designer specialising in UI design and design systems.
+              Product designer specialising in complex, data-heavy interfaces and design systems.
             </p>
             <p className="fig-hero-card fig-hero-chip fig-hero-chip-human">
-              HUMAN-AGENT
-              <br />
-              INTERACTION
+              Spatial &amp; 3D interaction
             </p>
             <p className="fig-hero-word fig-hero-coder">
               <span aria-hidden="true">&lt;</span>CODER<span aria-hidden="true">&gt;</span>
             </p>
             <p className="fig-hero-card fig-hero-intro fig-hero-intro-code">
-              Frontend engineer crafting digital products through code and AI.
+              Frontend engineer building interactive, data-driven interfaces with code and AI.
             </p>
             <p className="fig-hero-card fig-hero-chip fig-hero-chip-eng">
-              DESIGN
-              <br />
-              ENGINEERING
-              <br />
-              AGENTIC UX
+              Design engineering · AI &amp; data visualization
             </p>
             <a href="#work" className="fig-hero-explore" aria-label="Scroll to about">
               Scroll
@@ -574,6 +568,29 @@ function Index() {
                   </div>
                 </li>
               </ol>
+            </div>
+          </section>
+          <section
+            id="3d-visualizations"
+            className="projects-section"
+            aria-labelledby="visualizations-title"
+          >
+            <div className="featured-section">
+              <div className="featured-header">
+                <p className="work-tag featured-tag">[ 3D WORK ]</p>
+                <h2 id="visualizations-title" className="featured-kicker">
+                  Blender 3D
+                </h2>
+              </div>
+              <div className="visualization-embed">
+                <iframe
+                  src="https://www.loom.com/embed/e8e45802e79c4377af1cfa60f4d225c3?hideEmbedTopBar=true&hide_owner=true&hide_share=true&hide_title=true"
+                  title="Blender 3D walkthrough"
+                  allow="fullscreen"
+                  allowFullScreen
+                  loading="lazy"
+                />
+              </div>
             </div>
           </section>
           <section id="about" className="about-section">

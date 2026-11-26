@@ -225,7 +225,7 @@ function Index() {
                 <h2
                   id="floating-work-title"
                   className="about-statement"
-                  aria-label="I’m Trudy, a Design Engineer. I design and build digital products through both design and frontend code. I use AI-assisted tools to accelerate development while maintaining control over design decisions and code quality."
+                  aria-label="I’m Trudy, a Design Engineer. I design and build interfaces for complex systems: data-heavy tools, spatial and 3D interactions, and AI-assisted products. I take ideas from research to working frontend code, using AI to move faster without giving up craft."
                 >
                   <span className="floating-line" aria-hidden="true">
                     <span className="floating-word">I’m </span>
@@ -237,32 +237,39 @@ function Index() {
                     <span className="floating-word">design </span>
                     <span className="floating-word">and </span>
                     <span className="floating-word">build </span>
-                    <span className="floating-word">digital </span>
-                    <span className="floating-word">products </span>
-                    <span className="floating-word">through </span>
-                    <span className="floating-word">both </span>
-                    <span className="floating-word">design </span>
+                    <span className="floating-word">interfaces </span>
+                    <span className="floating-word">for </span>
+                    <span className="floating-word">complex </span>
+                    <span className="floating-word">systems: </span>
+                    <span className="floating-word">data-heavy </span>
+                    <span className="floating-word">tools, </span>
+                    <span className="floating-word">spatial </span>
                     <span className="floating-word">and </span>
-                    <span className="floating-word">frontend </span>
-                    <span className="floating-word">code.</span>
+                    <span className="floating-word">3D </span>
+                    <span className="floating-word">interactions, </span>
+                    <span className="floating-word">and </span>
+                    <span className="floating-word">AI-assisted </span>
+                    <span className="floating-word">products.</span>
                   </span>
                   <span className="floating-line" aria-hidden="true">
                     <span className="floating-word">I </span>
-                    <span className="floating-word">use </span>
-                    <span className="floating-word">AI-assisted </span>
-                    <span className="floating-word">tools </span>
+                    <span className="floating-word">take </span>
+                    <span className="floating-word">ideas </span>
+                    <span className="floating-word">from </span>
+                    <span className="floating-word">research </span>
                     <span className="floating-word">to </span>
-                    <span className="floating-word">accelerate </span>
-                    <span className="floating-word">development </span>
-                    <span className="floating-word">while </span>
-                    <span className="floating-word">maintaining </span>
-                    <span className="floating-word">control </span>
-                    <span className="floating-word">over </span>
-                    <span className="floating-word">design </span>
-                    <span className="floating-word">decisions </span>
-                    <span className="floating-word">and </span>
-                    <span className="floating-word">code </span>
-                    <span className="floating-word">quality.</span>
+                    <span className="floating-word">working </span>
+                    <span className="floating-word">frontend </span>
+                    <span className="floating-word">code, </span>
+                    <span className="floating-word">using </span>
+                    <span className="floating-word">AI </span>
+                    <span className="floating-word">to </span>
+                    <span className="floating-word">move </span>
+                    <span className="floating-word">faster </span>
+                    <span className="floating-word">without </span>
+                    <span className="floating-word">giving </span>
+                    <span className="floating-word">up </span>
+                    <span className="floating-word">craft.</span>
                   </span>
                 </h2>
               </div>

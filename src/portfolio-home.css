@@ -1506,13 +1506,33 @@ html:has(.portfolio-home) {
 body:has(.project-overlay) .portfolio-home .portfolio-cursor {
   opacity: 0;
 }
+.portfolio-home .viz-brand {
+  margin-top: 48px;
+}
+.portfolio-home .viz-brand .case-index {
+  display: block;
+}
+.portfolio-home .viz-brand .case-title {
+  margin-top: 24px;
+}
+.portfolio-home .viz-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+  margin-top: 48px;
+}
+.portfolio-home .viz-main,
+.portfolio-home .viz-dossier {
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
 .portfolio-home .visualization-embed {
   position: relative;
   aspect-ratio: 16 / 9;
   width: 100%;
-  margin-top: 48px;
-  overflow: hidden;
-  border-radius: 12px;
   background: var(--muted);
 }
 .portfolio-home .visualization-embed iframe {
@@ -1521,4 +1541,86 @@ body:has(.project-overlay) .portfolio-home .portfolio-cursor {
   width: 100%;
   height: 100%;
   border: 0;
+}
+.portfolio-home .viz-main {
+  border: 0;
+  border-radius: 0;
+}
+.portfolio-home .viz-main .visualization-embed {
+  border-radius: 8px;
+  overflow: hidden;
+}
+.portfolio-home .viz-caption {
+  padding-top: 24px;
+}
+.portfolio-home .viz-caption .case-summary {
+  max-width: 72ch;
+}
+.portfolio-home .viz-caption .case-categories {
+  margin-top: 20px;
+  white-space: normal;
+}
+.portfolio-home .viz-dossier {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  border-radius: 16px;
+}
+.portfolio-home .viz-dossier-head {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 20px;
+}
+.portfolio-home .viz-dossier-kicker {
+  color: var(--accent-text);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.portfolio-home .viz-dossier-title {
+  color: var(--foreground);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.portfolio-home .viz-dossier-meta {
+  color: var(--muted-foreground);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.portfolio-home .viz-specs {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+.portfolio-home .viz-spec {
+  padding-block: 18px;
+  border-top: 1px solid var(--border);
+}
+.portfolio-home .viz-spec dt,
+.portfolio-home .viz-spec-label {
+  color: var(--muted-foreground);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.portfolio-home .viz-spec dd {
+  margin: 10px 0 0;
+}
+.portfolio-home .viz-spec-note {
+  color: var(--foreground);
+  font-size: 15px;
+  line-height: 1.6;
+}
+.portfolio-home .viz-spec-value {
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 600;
+}
+@media (width < 1024px) {
+  .portfolio-home .viz-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

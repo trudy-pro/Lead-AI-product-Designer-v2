@@ -225,7 +225,7 @@ function Index() {
                 <h2
                   id="floating-work-title"
                   className="about-statement"
-                  aria-label="I’m Trudy, a Design Engineer. I design and build interfaces for complex systems: data-heavy tools, spatial and 3D interactions, and AI-assisted products. I take ideas from research to working frontend code, using AI to move faster without giving up craft."
+                  aria-label="I’m Trudy, a Design Engineer. I design and build interfaces for complex systems: data-heavy tools, spatial and 3D interactions, and AI-assisted products. I take ideas from research to working frontend code."
                 >
                   <span className="floating-line" aria-hidden="true">
                     <span className="floating-word">I’m </span>
@@ -260,16 +260,7 @@ function Index() {
                     <span className="floating-word">to </span>
                     <span className="floating-word">working </span>
                     <span className="floating-word">frontend </span>
-                    <span className="floating-word">code, </span>
-                    <span className="floating-word">using </span>
-                    <span className="floating-word">AI </span>
-                    <span className="floating-word">to </span>
-                    <span className="floating-word">move </span>
-                    <span className="floating-word">faster </span>
-                    <span className="floating-word">without </span>
-                    <span className="floating-word">giving </span>
-                    <span className="floating-word">up </span>
-                    <span className="floating-word">craft.</span>
+                    <span className="floating-word">code.</span>
                   </span>
                 </h2>
               </div>
@@ -586,17 +577,80 @@ function Index() {
               <div className="featured-header">
                 <p className="work-tag featured-tag">[ 3D WORK ]</p>
                 <h2 id="visualizations-title" className="featured-kicker">
-                  Blender 3D
+                  Other Projects
                 </h2>
               </div>
-              <div className="visualization-embed">
-                <iframe
-                  src="https://www.loom.com/embed/e8e45802e79c4377af1cfa60f4d225c3?hideEmbedTopBar=true&hide_owner=true&hide_share=true&hide_title=true"
-                  title="Blender 3D walkthrough"
-                  allow="fullscreen"
-                  allowFullScreen
-                  loading="lazy"
-                />
+              <div className="viz-brand">
+                <span className="case-index">4</span>
+                <h3 className="case-title">Blender 3D</h3>
+                <p className="case-subtitle">3D Architectural Restoration</p>
+              </div>
+              <div className="viz-layout">
+                <figure className="viz-main">
+                  <div className="visualization-embed">
+                    <iframe
+                      src="https://www.loom.com/embed/e8e45802e79c4377af1cfa60f4d225c3?hideEmbedTopBar=true&hide_owner=true&hide_share=true&hide_title=true&muted=1"
+                      title="Blender 3D walkthrough of the Old Swiss House reconstruction"
+                      allow="fullscreen"
+                      allowFullScreen
+                      loading="lazy"
+                    />
+                  </div>
+                  <figcaption className="viz-caption">
+                    <h3 className="case-title">
+                      Full House Reconstruction &amp; Architectural Restoration
+                    </h3>
+                    <p className="case-summary">
+                      Comprehensive 3D reconstruction and walkthrough in Blender 4.3, faithfully
+                      capturing traditional Alpine chalet timber framing, facade detailing,
+                      authentic rooflines, and grounds, alongside handcrafted interior carpentry,
+                      antique ceramic masonry stove modeling, and lived-in historical furnishings.
+                    </p>
+                    <p className="case-categories">
+                      3D Modelling, Architectural Visualisation, Texturing, Lighting, Rendering, VR
+                      Environments
+                    </p>
+                  </figcaption>
+                </figure>
+                <aside className="viz-dossier" aria-labelledby="viz-dossier-title">
+                  <div className="viz-dossier-head">
+                    <p className="viz-dossier-kicker">Project overview</p>
+                    <h3 id="viz-dossier-title" className="viz-dossier-title">
+                      Reconstructing a historic Swiss chalet
+                    </h3>
+                    <p className="viz-dossier-meta">
+                      Architectural visualisation · Virtual reality
+                    </p>
+                  </div>
+                  <dl className="viz-specs">
+                    <div className="viz-spec">
+                      <dt>Project scope</dt>
+                      <dd className="viz-spec-note">
+                        I reconstructed the interior and exterior of an 18th-century Swiss chalet in
+                        3D, focusing on its timber structure, architectural details and interior
+                        materials.
+                      </dd>
+                    </div>
+                    <div className="viz-spec">
+                      <dt>Tools</dt>
+                      <dd className="viz-spec-value">Blender 4.3.2 · Cycles · Loom</dd>
+                    </div>
+                    <div className="viz-spec">
+                      <dt>Materials</dt>
+                      <dd className="viz-spec-note">
+                        I worked with aged wood textures and glazed ceramic tiles to recreate the
+                        character of the original building.
+                      </dd>
+                    </div>
+                    <div className="viz-spec">
+                      <dt>Lighting</dt>
+                      <dd className="viz-spec-note">
+                        I experimented with natural sunlight and interior lighting to capture the
+                        atmosphere of the chalet.
+                      </dd>
+                    </div>
+                  </dl>
+                </aside>
               </div>
             </div>
           </section>
